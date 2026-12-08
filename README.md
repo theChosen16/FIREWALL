@@ -4,7 +4,7 @@ This repository contains the Fast Integrated Runaway Electron WALL loads (FIREWA
 
 **FIREWALL** is a surrogate model that enables a quick assessment of volumetric wall heating by runaway electrons, taking into account the energy and incidence angles of the incoming particles and realistic 3D wall geometry. Specifically, FIREWALL solves multiple time-dependent 1D heat diffusion equations for every mesh triangle in a realistic tokamak 3D wall geometry employing a Finite Volume Method with an implicit time integration scheme to handle the non-linear material properties and stiff source terms efficiently. FIREWALL can be coupled to the JOREK code or other runaway electron modelling codes.
 
-The official FIREWALL paper is TO BE ADDED.
+The official FIREWALL paper is <https://arxiv.org/abs/2609.40132>.
 
 ## Key Features
 
@@ -131,7 +131,7 @@ This writes the HTML into `docs/html`; open `docs/html/index.html` to view it.
 
 ## Citing FIREWALL
 
-If you use FIREWALL in your publications, please cite the FIREWALL article: TO BE ADDED
+If you use FIREWALL in your publications, please cite the FIREWALL article: <https://arxiv.org/abs/2609.40132> along with the roadmap article for RE-induced PFC damage: <https://doi.org/10.1088/1361-6587/ae1c6c>.
 
 ## Development
 
